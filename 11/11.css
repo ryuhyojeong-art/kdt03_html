@@ -1,0 +1,27 @@
+#mainimg {
+  display: : flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+#mainimg > img {
+  width: 300px;
+  height: 300px;
+
+  
+
+}
+
+#mainimg > img {
+  width: 160px;
+  height: 160px;
+  background-color: aqua;
+  color: bisque;
+  border-radius: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 20px;
+
+}
